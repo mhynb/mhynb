@@ -1,16 +1,13 @@
-<!-- 双主题横幅：跟随 GitHub 明/暗主题自动切换，自托管不依赖外部服务 -->
+<!-- 全部为自托管 SVG 动画：旋转轨道 / 循环打字 / 技能雷达，明暗主题自动切换，无外部服务依赖 -->
 <p align="center">
   <img src="https://raw.githubusercontent.com/mhynb/mhynb/main/assets/banner-light.svg#gh-light-mode-only" alt="BL_Coder — Java 后端工程师 / 独立开发者" width="100%">
   <img src="https://raw.githubusercontent.com/mhynb/mhynb/main/assets/banner-dark.svg#gh-dark-mode-only" alt="BL_Coder — Java 后端工程师 / 独立开发者" width="100%">
 </p>
 
-<div align="center">
-
-### 把想法做成能用的东西。
-
-`Java 后端` · `独立开发` · `本地优先` · `持续构建`
-
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mhynb/mhynb/main/assets/typing-light.svg#gh-light-mode-only" alt="个人标语" width="440">
+  <img src="https://raw.githubusercontent.com/mhynb/mhynb/main/assets/typing-dark.svg#gh-dark-mode-only" alt="个人标语" width="440">
+</p>
 
 ---
 
@@ -22,18 +19,28 @@ Java 后端工程师，也做自己的小产品。白天写业务系统，晚上
 
 目前在补 Rust 和系统设计，目标是把「我知道怎么做」重新变回「我知道为什么这么做」。
 
+## 技能矩阵
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mhynb/mhynb/main/assets/radar-light.svg#gh-light-mode-only" alt="技能雷达图" width="460">
+  <img src="https://raw.githubusercontent.com/mhynb/mhynb/main/assets/radar-dark.svg#gh-dark-mode-only" alt="技能雷达图" width="460">
+</p>
+
 ## 精选项目
 
 **MirrorFin** · 本地优先的个人理财桌面应用
-Tauri + React + TypeScript。余额采用派生计算而非存储，数据全部留在本地。
+Tauri + React + TypeScript。余额采用派生计算而非存储，账本、持仓、现金流全部留在本地。一个不联网也能用的财富管理工具。
 
 **MapLit** · 离线旅行记录
-Electron + React + sql.js。语音优先输入、图片本地管理，给没信号的地方用。
+Electron + React + sql.js。语音优先输入，图片本地管理，为没信号的地方设计。旅行结束后，数据还是你自己的。
+
+> 两个都是本地优先桌面应用 —— 不登录、不上传、不绑架数据。
 
 ## 技术栈
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-7D8F69?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Spring-7D8F69?style=flat-square&logo=spring&logoColor=white" alt="Spring">
   <img src="https://img.shields.io/badge/Rust-7D8F69?style=flat-square&logo=rust&logoColor=white" alt="Rust">
   <img src="https://img.shields.io/badge/TypeScript-7D8F69?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
   <br>
@@ -43,6 +50,7 @@ Electron + React + sql.js。语音优先输入、图片本地管理，给没信�
   <br>
   <img src="https://img.shields.io/badge/Node.js-7D8F69?style=flat-square&logo=node.js&logoColor=white" alt="Node.js">
   <img src="https://img.shields.io/badge/SQLite-7D8F69?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Redis-7D8F69?style=flat-square&logo=redis&logoColor=white" alt="Redis">
   <img src="https://img.shields.io/badge/Docker-7D8F69?style=flat-square&logo=docker&logoColor=white" alt="Docker">
 </p>
 

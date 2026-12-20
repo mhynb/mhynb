@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 76" width="900" height="76" role="img" aria-label="个人标语">
+  <defs>
+    <clipPath id="c1"><rect x="0" y="0" width="0" height="76"><animate attributeName="width" values="0;0;440;440;0;0" keyTimes="0;0.008;0.12;0.20;0.22;1" dur="24s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="c2"><rect x="0" y="0" width="0" height="76"><animate attributeName="width" values="0;0;440;440;0;0" keyTimes="0;0.258;0.37;0.45;0.47;1" dur="24s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="c3"><rect x="0" y="0" width="0" height="76"><animate attributeName="width" values="0;0;440;440;0;0" keyTimes="0;0.508;0.62;0.70;0.72;1" dur="24s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="c4"><rect x="0" y="0" width="0" height="76"><animate attributeName="width" values="0;0;440;440;0;0" keyTimes="0;0.758;0.87;0.95;0.97;1" dur="24s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, 'Cascadia Code', monospace" font-size="30" font-weight="600" fill="#1C2019">
+    <g clip-path="url(#c1)"><text x="0" y="48">把想法做成能用的东西。<tspan fill="#7D8F69"><animate attributeName="opacity" values="1;1;0;0" dur="1s" repeatCount="indefinite"/>▍</tspan></text></g>
+    <g clip-path="url(#c2)"><text x="0" y="48">白天写业务，晚上做产品。<tspan fill="#7D8F69"><animate attributeName="opacity" values="1;1;0;0" dur="1s" repeatCount="indefinite"/>▍</tspan></text></g>
+    <g clip-path="url(#c3)"><text x="0" y="48">本地优先，数据属于你。<tspan fill="#7D8F69"><animate attributeName="opacity" values="1;1;0;0" dur="1s" repeatCount="indefinite"/>▍</tspan></text></g>
+    <g clip-path="url(#c4)"><text x="0" y="48">BUILD · LEARN · REPEAT<tspan fill="#7D8F69"><animate attributeName="opacity" values="1;1;0;0" dur="1s" repeatCount="indefinite"/>▍</tspan></text></g>
+  </g>
+</svg>
