@@ -1,58 +1,66 @@
-<!-- 顶部动态波浪横幅 (颜色会随时间变化) -->
+<!-- 双主题横幅：跟随 GitHub 明/暗主题自动切换，自托管不依赖外部服务 -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Hi%20there,%20I'm%20BL_%20Coder%20!&fontSize=70&fontAlignY=38&animation=twinkling&desc=Full-Stack%20Developer%20%7C%20Open%20Source%20Enthusiast&descAlignY=60&descAlign=62" alt="Header Banner" />
+  <img src="https://raw.githubusercontent.com/mhynb/mhynb/main/assets/banner-light.svg#gh-light-mode-only" alt="BL_Coder — Java 后端工程师 / 独立开发者" width="100%">
+  <img src="https://raw.githubusercontent.com/mhynb/mhynb/main/assets/banner-dark.svg#gh-dark-mode-only" alt="BL_Coder — Java 后端工程师 / 独立开发者" width="100%">
 </p>
 
-<!-- 动态打字机效果自我介绍 -->
-<h2 align="center">
-  <a href="https://readme-typing-svg.herokuapp.com"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2F80ED&center=true&vCenter=true&random=false&width=600&lines=Welcome+to+my+digital+garden+🌿;I+build+things+for+the+web+💻;Always+learning+and+exploring+🚀" alt="Typing SVG" /></a>
-</h2>
+<div align="center">
+
+### 把想法做成能用的东西。
+
+`Java 后端` · `独立开发` · `本地优先` · `持续构建`
+
+</div>
 
 ---
 
-### 👨‍💻 About Me (关于我)
+## 关于我
 
-> *"Code is like humor. When you have to explain it, it’s bad."* — Cory House
+Java 后端工程师，也做自己的小产品。白天写业务系统，晚上把冒出来的想法变成能跑起来的东西。
 
-- 🔭 I’m currently working on **[MapLit]**
-- 🌱 I’m currently learning **[Rust, WebAssembly, System Design]**
-- 👯 I’m looking to collaborate on **[https://github.com/mhynb/MapLit.git]**
-- 💬 Ask me about **[Java, Node.js, Cloud Architecture, etc.]**
-- 📫 How to reach me: **[22009200139@stu.xidian.edu.cn]**
-- ⚡ Fun fact: **[I drink way too much coffee]**
+做的东西大多 **本地优先** —— 数据应该属于使用它的人，不联网、不上传、不绑架。这是 MirrorFin 和 MapLit 的共同底色。
+
+目前在补 Rust 和系统设计，目标是把「我知道怎么做」重新变回「我知道为什么这么做」。
+
+## 精选项目
+
+**MirrorFin** · 本地优先的个人理财桌面应用
+Tauri + React + TypeScript。余额采用派生计算而非存储，数据全部留在本地。
+
+**MapLit** · 离线旅行记录
+Electron + React + sql.js。语音优先输入、图片本地管理，给没信号的地方用。
+
+## 技术栈
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-7D8F69?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Rust-7D8F69?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/TypeScript-7D8F69?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <br>
+  <img src="https://img.shields.io/badge/React-7D8F69?style=flat-square&logo=react&logoColor=white" alt="React">
+  <img src="https://img.shields.io/badge/Tauri-7D8F69?style=flat-square&logo=tauri&logoColor=white" alt="Tauri">
+  <img src="https://img.shields.io/badge/Electron-7D8F69?style=flat-square&logo=electron&logoColor=white" alt="Electron">
+  <br>
+  <img src="https://img.shields.io/badge/Node.js-7D8F69?style=flat-square&logo=node.js&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/SQLite-7D8F69?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Docker-7D8F69?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+</p>
+
+## 现在
+
+| | |
+|---|---|
+| **在做** | 美团 Java 后端 · MirrorFin · MapLit |
+| **在学** | Rust · 系统设计 |
+| **坐标** | 北京 |
+| **在线** | GitHub since 2023 |
+
+## 联系
+
+[GitHub](https://github.com/mhynb) · [Email](mailto:22009200139@stu.xidian.edu.cn)
 
 ---
 
-### 🛠️ Tech Stack (技术栈)
-
-<p align="center">
-  <!-- Languages -->
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-  <br>
-  <!-- Frontend -->
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-  <br>
-  <!-- Backend & DB -->
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-  <br>
-  <!-- Tools -->
-  <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</p>
-
----
-
-### 📊 GitHub Stats (数据统计)
-
-<p align="center">
-  <!-- 替换 YOUR_GITHUB_USERNAME 为你的真实 GitHub 账号名 -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mhynb&theme=radical&hide_border=true&background=0D1117" alt="GitHub Streak" />
-</p>
+<div align="center">
+  <sub>在消耗之外，保留一条自己在长的通道。</sub>
+</div>

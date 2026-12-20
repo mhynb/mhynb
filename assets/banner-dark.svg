@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="BL_Coder - Java 后端工程师与独立开发者">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#9CB189" stroke-width="0.6" opacity="0.12"/>
+    </pattern>
+    <linearGradient id="gridfade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#161916" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#161916" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="280" fill="#161916"/>
+  <rect x="560" width="640" height="280" fill="url(#grid)"/>
+  <rect x="560" width="640" height="280" fill="url(#gridfade)"/>
+
+  <text x="60" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, 'Cascadia Code', monospace" font-size="12" fill="#9CB189" letter-spacing="3">// ENGINEER · BUILDER · LEARNER</text>
+
+  <text x="60" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="76" font-weight="700" fill="#E8EDE3" letter-spacing="-2">BL_Coder</text>
+
+  <text x="60" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="400" fill="#A3AD9B" letter-spacing="1">Java 后端工程师 <tspan fill="#6B7566">·</tspan> 独立开发者</text>
+
+  <text x="60" y="240" font-family="ui-monospace, SFMono-Regular, Menlo, 'Cascadia Code', monospace" font-size="13" fill="#9CB189" letter-spacing="2.5">JAVA  ·  RUST  ·  TYPESCRIPT  ·  TAURI  ·  SQLITE</text>
+
+  <g transform="translate(930, 140)">
+    <circle r="105" fill="none" stroke="#9CB189" stroke-width="1" opacity="0.22"/>
+    <circle r="76" fill="none" stroke="#9CB189" stroke-width="1" opacity="0.38"/>
+    <circle r="47" fill="none" stroke="#9CB189" stroke-width="1.5" opacity="0.65"/>
+
+    <path d="M 0 -105 A 105 105 0 0 1 105 0" fill="none" stroke="#9CB189" stroke-width="3" stroke-linecap="round"/>
+    <path d="M -76 0 A 76 76 0 0 0 0 76" fill="none" stroke="#9CB189" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+    <path d="M 0 -47 A 47 47 0 0 0 -47 0" fill="none" stroke="#9CB189" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+
+    <path d="M -8 -12 L -18 0 L -8 12" fill="none" stroke="#9CB189" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 8 -12 L 18 0 L 8 12" fill="none" stroke="#9CB189" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="3" y1="-14" x2="-3" y2="14" stroke="#9CB189" stroke-width="2" stroke-linecap="round"/>
+
+    <circle cx="105" cy="0" r="4" fill="#9CB189"/>
+    <circle cx="-76" cy="0" r="4" fill="#9CB189"/>
+    <circle cx="0" cy="-47" r="3.5" fill="#9CB189" opacity="0.7"/>
+    <circle cx="0" cy="76" r="3.5" fill="#9CB189" opacity="0.7"/>
+
+    <path d="M -4 -140 h 8 M 0 -144 v 8" stroke="#9CB189" stroke-width="1" opacity="0.4"/>
+    <path d="M 136 0 h 8 M 140 -4 v 8" stroke="#9CB189" stroke-width="1" opacity="0.4"/>
+  </g>
+
+  <line x1="60" y1="262" x2="1140" y2="262" stroke="#E8EDE3" stroke-width="0.6" opacity="0.10"/>
+  <text x="1140" y="254" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#9CB189" letter-spacing="2.5" opacity="0.85">BUILD · LEARN · REPEAT</text>
+</svg>
