@@ -22,8 +22,8 @@
 目前在补 Rust 和系统设计。熟练能让人把活干完，但我想一直保留追问「为什么」的习惯：知道怎么做，更知道为什么这么做。
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mhynb/mhynb/main/assets/neofetch-light.svg#gh-light-mode-only" alt="Neofetch 风格个人信息卡片" width="560">
-  <img src="https://raw.githubusercontent.com/mhynb/mhynb/main/assets/neofetch-dark.svg#gh-dark-mode-only" alt="Neofetch 风格个人信息卡片" width="560">
+  <img src="https://raw.githubusercontent.com/mhynb/mhynb/main/assets/neofetch-light.svg#gh-light-mode-only" alt="Neofetch 风格个人信息卡片" width="100%">
+  <img src="https://raw.githubusercontent.com/mhynb/mhynb/main/assets/neofetch-dark.svg#gh-dark-mode-only" alt="Neofetch 风格个人信息卡片" width="100%">
 </p>
 
 ## 技能矩阵
@@ -76,13 +76,17 @@ Electron + React + sql.js。语音优先输入，图片本地管理，为没信�
 
 ## 现在
 
+<div align="center">
+
 | | |
-|---|---|
+|:---|:---|
 | **在做** | 美团 Java 后端 · MirrorFin · MapLit |
 | **在学** | Rust · 系统设计 |
 | **关注** | 本地优先软件 · 开发者工具 · 个人理财 |
 | **坐标** | 北京 |
 | **在线** | GitHub since 2023 |
+
+</div>
 
 ## 联系
 
