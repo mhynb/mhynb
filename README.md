@@ -19,6 +19,11 @@ Java 后端工程师，也做自己的小产品。白天写业务系统，晚上
 
 目前在补 Rust 和系统设计，目标是把「我知道怎么做」重新变回「我知道为什么这么做」。
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mhynb/mhynb/main/assets/neofetch-light.svg#gh-light-mode-only" alt="Neofetch 风格个人信息卡片" width="560">
+  <img src="https://raw.githubusercontent.com/mhynb/mhynb/main/assets/neofetch-dark.svg#gh-dark-mode-only" alt="Neofetch 风格个人信息卡片" width="560">
+</p>
+
 ## 技能矩阵
 
 <p align="center">
@@ -66,6 +71,11 @@ Electron + React + sql.js。语音优先输入，图片本地管理，为没信�
 ## 联系
 
 [GitHub](https://github.com/mhynb) · [Email](mailto:22009200139@stu.xidian.edu.cn)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mhynb/mhynb/main/assets/matrix-light.svg#gh-light-mode-only" alt="数据流动画" width="100%">
+  <img src="https://raw.githubusercontent.com/mhynb/mhynb/main/assets/matrix-dark.svg#gh-dark-mode-only" alt="数据流动画" width="100%">
+</p>
 
 ---
 

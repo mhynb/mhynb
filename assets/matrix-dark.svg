@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" width="760" height="200" role="img" aria-label="数据流动画装饰">
+  <rect width="760" height="200" fill="#161916"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#9CB189">
+    <g opacity="0.6">
+      <text x="20" y="0">1<animateTransform attributeName="transform" type="translate" values="0,-10; 0,215" dur="3.2s" begin="0s" repeatCount="indefinite"/>01</text>
+      <text x="20" y="-40">0<animateTransform attributeName="transform" type="translate" values="0,-10; 0,215" dur="3.2s" begin="1.1s" repeatCount="indefinite"/>10</text>
+      <text x="72" y="0">0<animateTransform attributeName="transform" type="translate" values="0,-10; 0,215" dur="4.1s" begin="0.4s" repeatCount="indefinite"/>11</text>
+      <text x="72" y="-60">1<animateTransform attributeName="transform" type="translate" values="0,-10; 0,215" dur="4.1s" begin="2.2s" repeatCount="indefinite"/>01</text>
+      <text x="124" y="0">1<animateTransform attributeName="transform" type="translate" values="0,-10; 0,215" dur="2.9s" begin="1.6s" repeatCount="indefinite"/>01</text>
+      <text x="124" y="-30">0<animateTransform attributeName="transform" type="translate" values="0,-10; 0,215" dur="2.9s" begin="0.2s" repeatCount="indefinite"/>11</text>
+      <text x="640" y="0">0<animateTransform attributeName="transform" type="translate" values="0,-10; 0,215" dur="3.6s" begin="0.7s" repeatCount="indefinite"/>10</text>
+      <text x="640" y="-50">1<animateTransform attributeName="transform" type="translate" values="0,-10; 0,215" dur="3.6s" begin="2.5s" repeatCount="indefinite"/>01</text>
+      <text x="692" y="0">1<animateTransform attributeName="transform" type="translate" values="0,-10; 0,215" dur="4.4s" begin="1.3s" repeatCount="indefinite"/>10</text>
+      <text x="692" y="-70">0<animateTransform attributeName="transform" type="translate" values="0,-10; 0,215" dur="4.4s" begin="0.1s" repeatCount="indefinite"/>01</text>
+      <text x="744" y="0">0<animateTransform attributeName="transform" type="translate" values="0,-10; 0,215" dur="3.0s" begin="2.0s" repeatCount="indefinite"/>11</text>
+    </g>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#E8EDE3" text-anchor="middle">
+    <text x="380" y="88" font-weight="700" letter-spacing="1">&lt; / &gt;</text>
+  </g>
+  <text x="380" y="118" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#9CB189" letter-spacing="2">LOCAL FIRST · ALWAYS LEARNING</text>
+</svg>

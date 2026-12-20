@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-label="Neofetch 风格个人信息卡片">
+  <rect x="0" y="0" width="760" height="420" rx="10" fill="#F5F3ED" stroke="#7D8F69" stroke-width="1" stroke-opacity="0.35"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, 'Cascadia Code', monospace">
+    <rect x="0" y="0" width="760" height="34" rx="10" fill="#EAE8DF"/>
+    <rect x="0" y="24" width="760" height="10" fill="#EAE8DF"/>
+    <circle cx="22" cy="17" r="5" fill="#C98B7A"/>
+    <circle cx="40" cy="17" r="5" fill="#C9B27A"/>
+    <circle cx="58" cy="17" r="5" fill="#8FA77B"/>
+    <text x="380" y="22" text-anchor="middle" font-size="12" fill="#5B6355">bl_coder@meituan: ~</text>
+
+    <g font-size="11" fill="#7D8F69" letter-spacing="0.5">
+      <text x="34" y="90">      .--------.</text>
+      <text x="34" y="107">     /  .--.    \</text>
+      <text x="34" y="124">    |  /    \    |</text>
+      <text x="34" y="141">    | |  &lt;/&gt;  | |</text>
+      <text x="34" y="158">    |  \    /    |</text>
+      <text x="34" y="175">     \  '--'    /</text>
+      <text x="34" y="192">      '--------'</text>
+      <text x="34" y="216">    BL_CODER</text>
+      <text x="34" y="233">    ~~~~~~~~~</text>
+    </g>
+
+    <g font-size="13" transform="translate(268, 90)">
+      <text x="0" y="0" font-weight="700" fill="#1C2019">BL_Coder</text>
+      <text x="130" y="0" fill="#7D8F69">@ meituan</text>
+      <text x="0" y="22" fill="#5B6355">------------------------</text>
+      <text x="0" y="44"><tspan fill="#7D8F69">OS</tspan><tspan fill="#5B6355">      :: Arch Linux</tspan></text>
+      <text x="0" y="66"><tspan fill="#7D8F69">Host</tspan><tspan fill="#5B6355">     :: ThinkPad X1</tspan></text>
+      <text x="0" y="88"><tspan fill="#7D8F69">Uptime</tspan><tspan fill="#5B6355">  :: since 2023</tspan></text>
+      <text x="0" y="110"><tspan fill="#7D8F69">Shell</tspan><tspan fill="#5B6355">   :: bash</tspan></text>
+      <text x="0" y="132"><tspan fill="#7D8F69">Lang</tspan><tspan fill="#5B6355">   :: Java / Rust / TS</tspan></text>
+      <text x="0" y="154"><tspan fill="#7D8F69">Editor</tspan><tspan fill="#5B6355">  :: IntelliJ IDEA</tspan></text>
+      <text x="0" y="176"><tspan fill="#7D8F69">Focus</tspan><tspan fill="#5B6355">   :: backend + indie</tspan></text>
+      <text x="0" y="198"><tspan fill="#7D8F69">Builds</tspan><tspan fill="#5B6355">  :: MirrorFin, MapLit</tspan></text>
+      <text x="0" y="220"><tspan fill="#7D8F69">Theme</tspan><tspan fill="#5B6355">   ::</tspan></text>
+      <g font-size="11">
+        <rect x="60" y="209" width="18" height="14" fill="#7D8F69"/>
+        <rect x="78" y="209" width="18" height="14" fill="#9EB08C"/>
+        <rect x="96" y="209" width="18" height="14" fill="#B9C6A9"/>
+        <rect x="114" y="209" width="18" height="14" fill="#D3DCC8"/>
+        <rect x="132" y="209" width="18" height="14" fill="#E6EBDE"/>
+      </g>
+      <text x="0" y="260" fill="#5B6355">  <tspan fill="#7D8F69">●</tspan> 本地优先，数据属于你</text>
+      <text x="0" y="282" fill="#5B6355">  <tspan fill="#7D8F69">●</tspan> BUILD · LEARN · REPEAT</text>
+    </g>
+
+    <text x="34" y="390" font-size="12" fill="#7D8F69">$ <tspan fill="#1C2019">echo "stay curious"</tspan><tspan fill="#7D8F69"><animate attributeName="opacity" values="1;1;0;0" dur="1.1s" repeatCount="indefinite"/>▍</tspan></text>
+  </g>
+</svg>
